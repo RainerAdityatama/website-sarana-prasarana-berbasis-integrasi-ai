@@ -13,6 +13,7 @@ import HalamanPeminjamanPublic from "./public_page/PeminjamanPublic"
 import HalamanPeminjamanManagementPublic from "./public_page/PeminjamanManagementPublic"
 import HalamanLaporanKerusakanPublic from "./public_page/LaporanKerusakanPublic"
 import DetailLaporanKerusakan from "./admin_page/laporan_kerusakan/DetailLaporanKerusakan"
+import Halaman404 from "./auth_page/404_page/404Page"
 
 function App() {
   return (
@@ -37,6 +38,8 @@ function App() {
         <Route element={<GuestRoute />}>
           <Route path="/portal-web-sarpras-afm/masuk" element={<Login />} />
         </Route>
+
+        <Route path="*" element={<Halaman404/>} />
       </Routes>
     </>
   )
