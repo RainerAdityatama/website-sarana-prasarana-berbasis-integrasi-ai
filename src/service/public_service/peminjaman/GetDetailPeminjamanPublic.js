@@ -13,11 +13,7 @@ export const GetPeminjamanManagementPublic = async (id) => {
   }
 
   const { data, error } = await supabase
-    .from("transactions")
-    .select(
-      "id, stok_id, item_stocks (kode_label), nama_peminjam, lokasi, status, borrowed_at, returned_at",
-    )
-    .eq("id", id)
+    .rpc("get_transaction_detail", { p_id: id })
     .single();
 
   if (error) throw new Error(error.message);

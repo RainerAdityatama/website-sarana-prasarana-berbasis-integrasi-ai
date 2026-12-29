@@ -65,7 +65,7 @@ export default function HalamanPeminjamanManagementPublic() {
                                                 </tr>
                                             ) : (
                                                 <tr key={peminjaman.id} className="hover:bg-gray-50 transition-colors">
-                                                    <td className="py-4 px-6 font-medium text-gray-900">{peminjaman.item_stocks?.kode_label}</td>
+                                                    <td className="py-4 px-6 font-medium text-gray-900">{peminjaman.kode_label}</td>
                                                     <td className="py-4 px-6 text-gray-700">{peminjaman.nama_peminjam}</td>
                                                     <td className="py-4 px-6 text-gray-500">{peminjaman.lokasi}</td>
                                                     <td className="py-4 px-6">
